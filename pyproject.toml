@@ -1,0 +1,15 @@
+[project]
+name = "accounting"
+version = "1.0.0"
+description = "Personal accounting app"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+org = "com.myapp"
+product = "Muhasabati"
+company = "Me"
+copyright = "Copyright (C) 2026"
+
+[tool.flet.android]
+min_sdk_version = 24
